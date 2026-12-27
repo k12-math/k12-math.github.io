@@ -8,4 +8,5 @@ nav:
   - grade-12
   - teacher-resources
   - interactive-graphs.md
-  - "*"
+  - glob: "*"      # any other page you add
+    ignore_no_matches: true
