@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+  {% if page.meta and page.meta.source %}
+  <div class="lesson-tools">
+    {% if page.url.split('/')[0] not in config.extra.no_pdf %}
+    <a class="md-button md-button--primary" href="lesson.pdf" download="{{ page.title | striptags | replace(':', '') }}.pdf">Download PDF</a>
+    {% endif %}
+    <a class="md-button" href="{{ page.meta.source }}">Original lesson: videos and quizzes</a>
+  </div>
+  {% endif %}
+  {{ super() }}
+  {% if page.meta and page.meta.source %}
+  <p class="lesson-credit">Adapted from <a href="{{ page.meta.source }}">{{ page.title }}</a>, {{ page.meta.course }}, by the Centre for
+  Education in Mathematics and Computing (CEMC), University of Waterloo, under
+  <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. The text was reformatted, and some images may be linked rather than shown.</p>
+  {% endif %}
+{% endblock %}

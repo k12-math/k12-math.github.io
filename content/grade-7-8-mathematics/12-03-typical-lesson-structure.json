@@ -1,0 +1,18 @@
+{
+ "course": "grade-7-8-mathematics",
+ "unit_no": 12,
+ "unit": "Course Information",
+ "lesson_no": 3,
+ "title": "Typical Lesson Structure",
+ "source": "https://courseware.cemc.uwaterloo.ca/27/74/assignments/579",
+ "sections": [
+  {
+   "name": "Typical Lesson Structure",
+   "html": "<div class=\"course-info\">\n<h2>Typical Lesson Structure</h2>\n<p>Each lesson in the course is divided into the following three sections.</p>\n<div class=\"row WRP last\">\n<div class=\"col-xs-4\">\n<p style=\"text-align: center;\"><img alt=\" \" class=\"rounded-circle\" src=\"https://content-cdn.mobius.cloud/cemc_prod_8941053c/Gr78000/units/Course-Information/LessonStructure-1.svg\" style=\"width: 150px; height: 150px;\"/></p>\n<h3 style=\"text-align: center;\">Watch</h3>\n<p>In this section, you will find the video instruction (or lesson presentations) along with a text alternative.</p>\n</div>\n<div class=\"col-xs-4\">\n<p style=\"text-align: center;\"><img alt=\" \" class=\"rounded-circle\" src=\"https://content-cdn.mobius.cloud/cemc_prod_8941053c/Gr78000/units/Course-Information/LessonStructure-2.svg\" style=\"width: 150px; height: 150px;\"/></p>\n<h3 style=\"text-align: center;\">Review</h3>\n<p>In this section, you will find a selection of quiz questions from the lesson presentations. Each question provides immediate feedback on your answer.</p>\n</div>\n<div class=\"col-xs-4\">\n<p style=\"text-align: center;\"><img alt=\" \" class=\"rounded-circle\" src=\"https://content-cdn.mobius.cloud/cemc_prod_8941053c/Gr78000/units/Course-Information/LessonStructure-3.svg\" style=\"width: 150px; height: 150px;\"/></p>\n<h3 style=\"text-align: center;\">Practise</h3>\n<p>In this section, you will find a list of exercises along with answers and partial solutions.  These exercises test a deeper understanding than the review questions.</p>\n</div>\n</div>\n<div class=\"watch\">\n<p>Presentations in the Watch section generally contain the following elements:</p>\n<ul>\n<li><img alt=\" \" src=\"https://content-cdn.mobius.cloud/cemc_prod_8941053c/Gr78000/units/Course-Information/LessonStructure-4.svg\" style=\"width: 50px; height: 50px;\"/><strong>Try This</strong>: A question to motivate the mathematics that you will learn in this lesson.</li>\n<li><img alt=\" \" src=\"https://content-cdn.mobius.cloud/cemc_prod_8941053c/Gr78000/units/Course-Information/LessonStructure-5.svg\" style=\"width: 50px; height: 50px;\"/> <strong>Check Your Understanding</strong>: A question to check whether you understand a concept.</li>\n<li><img alt=\" \" src=\"https://content-cdn.mobius.cloud/cemc_prod_8941053c/Gr78000/units/Course-Information/LessonStructure-6.svg\" style=\"width: 50px; height: 50px;\"/> <strong>Explore This</strong>: A guided exploration where you create or manipulate mathematical objects.</li>\n<li><img alt=\" \" src=\"https://content-cdn.mobius.cloud/cemc_prod_8941053c/Gr78000/units/Course-Information/LessonStructure-7.svg\" style=\"width: 50px; height: 50px;\"/><strong>Take It With You</strong>: A question to motivate future learning. To be discussed with others!</li>\n</ul>\n</div>\n<p class=\"first\">An alternative format has been provided for the presentations in the Watch section.  This page is a text version of the video instruction and interactive elements.</p>\n<p class=\"first\">Each lesson also contains a page titled Question Descriptions. Here you will find brief descriptions of all of the interactive content in each of the lesson presentations. </p>\n</div>"
+  }
+ ],
+ "unit_intro": "",
+ "pages": [
+  "Typical Lesson Structure"
+ ]
+}

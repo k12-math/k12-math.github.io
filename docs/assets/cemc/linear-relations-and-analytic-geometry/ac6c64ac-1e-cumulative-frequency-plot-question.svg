@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 350">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: #f26f70;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-1, .cls-3 {
+        fill: #f26f70;
+      }
+
+      .cls-1, .cls-3, .cls-4 {
+        stroke-width: 2px;
+      }
+
+      .cls-2 {
+        stroke: #a5a5a5;
+        stroke-dasharray: 1.09;
+        stroke-width: .32px;
+      }
+
+      .cls-2, .cls-4, .cls-5, .cls-6 {
+        fill: none;
+      }
+
+      .cls-7 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-8 {
+        fill: #fff;
+      }
+
+      .cls-3 {
+        stroke: #231f20;
+      }
+
+      .cls-9 {
+        font-family: PalatinoLinotype-Roman, 'Palatino Linotype';
+        font-size: 18px;
+      }
+
+      .cls-9, .cls-10 {
+        fill: #010101;
+      }
+
+      .cls-4, .cls-5, .cls-6 {
+        stroke: #010101;
+      }
+
+      .cls-5 {
+        stroke-width: 1.4px;
+      }
+
+      .cls-6 {
+        stroke-width: 1.58px;
+      }
+    </style>
+  </defs>
+  <g id="white_background" data-name="white background">
+    <rect class="cls-8" width="550" height="350"/>
+  </g>
+  <g id="gridlines">
+    <g id="horizontal-line">
+      <g>
+        <line class="cls-4" x1="544.5" y1="281.19" x2="45.62" y2="281.19"/>
+        <polygon class="cls-10" points="541.19 277.1 540.51 277.83 544.12 281.19 540.51 284.55 541.19 285.28 545.59 281.19 541.19 277.1"/>
+        <polygon class="cls-10" points="48.93 277.1 49.61 277.83 46 281.19 49.61 284.55 48.93 285.28 44.53 281.19 48.93 277.1"/>
+      </g>
+    </g>
+    <g id="Layer_5" data-name="Layer 5">
+      <text class="cls-9" transform="translate(104.2 308.97)"><tspan x="0" y="0">1</tspan></text>
+      <text class="cls-9" transform="translate(277.31 308.97)"><tspan x="0" y="0">6</tspan></text>
+      <text class="cls-9" transform="translate(346.48 308.97)"><tspan x="0" y="0">8</tspan></text>
+      <text class="cls-9" transform="translate(411.45 308.97)"><tspan x="0" y="0">10</tspan></text>
+      <text class="cls-9" transform="translate(480.97 309.35)"><tspan x="0" y="0">12</tspan></text>
+      <text class="cls-9" transform="translate(173.94 308.97)"><tspan x="0" y="0">3</tspan></text>
+      <text class="cls-9" transform="translate(243.03 308.97)"><tspan x="0" y="0">5</tspan></text>
+      <text class="cls-9" transform="translate(312.11 308.97)"><tspan x="0" y="0">7</tspan></text>
+      <text class="cls-9" transform="translate(380.97 308.97)"><tspan x="0" y="0">9</tspan></text>
+      <text class="cls-9" transform="translate(446.43 309.28)"><tspan x="0" y="0">11</tspan></text>
+      <text class="cls-9" transform="translate(515.52 308.97)"><tspan x="0" y="0">13</tspan></text>
+      <text class="cls-9" transform="translate(138.88 309.04)"><tspan x="0" y="0">2</tspan></text>
+      <text class="cls-9" transform="translate(207.49 308.97)"><tspan x="0" y="0">4</tspan></text>
+    </g>
+    <g id="vertical_axis" data-name="vertical axis">
+      <text class="cls-9" transform="translate(37.17 234.84)"><tspan x="0" y="0">100</tspan></text>
+      <text class="cls-9" transform="translate(37.17 78.73)"><tspan x="0" y="0">400</tspan></text>
+      <text class="cls-9" transform="translate(37.17 130.76)"><tspan x="0" y="0">300</tspan></text>
+      <text class="cls-9" transform="translate(37.17 182.8)"><tspan x="0" y="0">200</tspan></text>
+      <text class="cls-9" transform="translate(37.17 26.69)"><tspan x="0" y="0">500</tspan></text>
+    </g>
+    <g id="vertical-dashes">
+      <g>
+        <line class="cls-5" x1="73.78" y1="276.32" x2="73.78" y2="286.32"/>
+        <line class="cls-5" x1="108.45" y1="276.32" x2="108.45" y2="286.32"/>
+        <line class="cls-5" x1="143.13" y1="276.32" x2="143.13" y2="286.32"/>
+        <line class="cls-5" x1="177.8" y1="276.32" x2="177.8" y2="286.32"/>
+        <line class="cls-5" x1="212.47" y1="276.32" x2="212.47" y2="286.32"/>
+        <line class="cls-5" x1="247.14" y1="276.32" x2="247.14" y2="286.32"/>
+        <line class="cls-5" x1="281.81" y1="276.32" x2="281.81" y2="286.32"/>
+        <line class="cls-5" x1="316.48" y1="276.32" x2="316.48" y2="286.32"/>
+        <line class="cls-5" x1="351.16" y1="276.32" x2="351.16" y2="286.32"/>
+        <line class="cls-5" x1="385.83" y1="276.32" x2="385.83" y2="286.32"/>
+        <line class="cls-5" x1="420.5" y1="276.32" x2="420.5" y2="286.32"/>
+        <line class="cls-5" x1="455.17" y1="276.32" x2="455.17" y2="286.32"/>
+        <line class="cls-5" x1="489.84" y1="276.32" x2="489.84" y2="286.32"/>
+        <line class="cls-5" x1="524.52" y1="276.32" x2="524.52" y2="286.32"/>
+      </g>
+    </g>
+    <g id="major-vertical-grid">
+      <g>
+        <line id="grid-veritcal" class="cls-2" x1="524.52" y1="21.2" x2="73.53" y2="21.2"/>
+        <line class="cls-2" x1="524.52" y1="73.21" x2="73.53" y2="73.21"/>
+        <line class="cls-2" x1="524.52" y1="125.22" x2="73.53" y2="125.22"/>
+        <line class="cls-2" x1="524.52" y1="177.23" x2="73.53" y2="177.23"/>
+        <line class="cls-2" x1="524.52" y1="229.24" x2="73.53" y2="229.24"/>
+        <line id="grid-veritcal-2" data-name="grid-veritcal" class="cls-2" x1="524.52" y1="281.25" x2="73.53" y2="281.25"/>
+      </g>
+    </g>
+    <g id="major-vertical-grid-2" data-name="major-vertical-grid">
+      <g>
+        <line id="grid-veritcal-3" data-name="grid-veritcal" class="cls-2" x1="524.52" y1="281.19" x2="524.51" y2="21.2"/>
+        <line class="cls-2" x1="489.84" y1="281.19" x2="489.84" y2="21.2"/>
+        <line class="cls-2" x1="455.17" y1="281.19" x2="455.17" y2="21.2"/>
+        <line class="cls-2" x1="420.5" y1="281.19" x2="420.5" y2="21.2"/>
+        <line class="cls-2" x1="385.83" y1="281.19" x2="385.83" y2="21.2"/>
+        <line class="cls-2" x1="351.16" y1="281.19" x2="351.16" y2="21.2"/>
+        <line class="cls-2" x1="316.48" y1="281.19" x2="316.48" y2="21.2"/>
+        <line class="cls-2" x1="281.81" y1="281.19" x2="281.81" y2="21.2"/>
+        <line class="cls-2" x1="247.14" y1="281.19" x2="247.14" y2="21.2"/>
+        <line class="cls-2" x1="212.47" y1="281.19" x2="212.47" y2="21.2"/>
+        <line class="cls-2" x1="177.8" y1="281.19" x2="177.8" y2="21.2"/>
+        <line class="cls-2" x1="143.13" y1="281.19" x2="143.12" y2="21.2"/>
+        <line class="cls-2" x1="108.45" y1="281.19" x2="108.45" y2="21.2"/>
+        <line id="grid-veritcal-4" data-name="grid-veritcal" class="cls-2" x1="73.78" y1="281.19" x2="73.78" y2="21.2"/>
+      </g>
+    </g>
+    <g id="horizontal-dashes">
+      <g>
+        <line class="cls-6" x1="68.78" y1="21.2" x2="78.78" y2="21.2"/>
+        <line class="cls-6" x1="68.78" y1="73.21" x2="78.78" y2="73.21"/>
+        <line class="cls-6" x1="68.78" y1="125.22" x2="78.78" y2="125.22"/>
+        <line class="cls-6" x1="68.78" y1="177.23" x2="78.78" y2="177.23"/>
+        <line class="cls-6" x1="68.78" y1="229.24" x2="78.78" y2="229.24"/>
+        <line class="cls-6" x1="68.78" y1="281.25" x2="78.78" y2="281.25"/>
+      </g>
+    </g>
+    <g id="vertical-line">
+      <g>
+        <line class="cls-4" x1="73.53" y1="7.39" x2="73.53" y2="311.1"/>
+        <polygon class="cls-10" points="69.44 10.7 70.17 11.39 73.53 7.77 76.89 11.39 77.62 10.7 73.53 6.31 69.44 10.7"/>
+        <polygon class="cls-10" points="69.44 307.79 70.17 307.11 73.53 310.72 76.89 307.11 77.62 307.79 73.53 312.19 69.44 307.79"/>
+      </g>
+    </g>
+  </g>
+  <g id="text">
+    <text class="cls-9" transform="translate(20.35 261.53) rotate(-90)"><tspan x="0" y="0">Cumulati</tspan><tspan class="cls-7" x="75.71" y="0">v</tspan><tspan x="85.57" y="0">e Frequency</tspan></text>
+    <text class="cls-9" transform="translate(219.03 341.13)"><tspan x="0" y="0">Screen times (hours)</tspan></text>
+  </g>
+  <g id="Lines">
+    <line class="cls-1" x1="160.48" y1="200.08" x2="91.11" y2="247.95"/>
+    <line class="cls-1" x1="160.48" y1="200.08" x2="232.15" y2="125.29"/>
+    <line class="cls-1" x1="229.59" y1="126.81" x2="301.35" y2="81.42"/>
+    <line class="cls-1" x1="299.3" y1="82.06" x2="368.39" y2="45.03"/>
+    <line class="cls-1" x1="368.39" y1="45.03" x2="440.14" y2="26.78"/>
+    <line class="cls-1" x1="440.14" y1="26.78" x2="507.3" y2="21.2"/>
+  </g>
+  <g id="points">
+    <circle class="cls-3" cx="91.11" cy="247.95" r="4"/>
+    <circle class="cls-3" cx="160.48" cy="200.08" r="4"/>
+    <circle class="cls-3" cx="229.59" cy="126.81" r="4"/>
+    <circle class="cls-3" cx="299.3" cy="82.06" r="4"/>
+    <circle class="cls-3" cx="368.39" cy="45.03" r="4"/>
+    <circle class="cls-3" cx="507.3" cy="21.2" r="4"/>
+    <circle class="cls-3" cx="440.14" cy="26.78" r="4"/>
+  </g>
+</svg>

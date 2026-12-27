@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="350" viewBox="0 0 350 350"><style><![CDATA[
+	.st0{fill:#1870B1;stroke:#000000;stroke-miterlimit:10;}
+	.st1{display:inline;fill:none;stroke:#1870B1;stroke-width:2;stroke-miterlimit:10;}
+	.st2{fill:none;stroke:#1870B1;stroke-width:2;stroke-miterlimit:10;}
+	.st3{display:inline;fill:none;stroke:#000000;stroke-miterlimit:10;}
+	.st4{fill:none;stroke:#000000;stroke-miterlimit:10;}
+	.st5{fill:#FFFFFF;}
+	.st6{display:inline;}
+	.st7{fill:none;stroke:#000000;stroke-width:2;stroke-miterlimit:10;stroke-dasharray:3,3;}
+	.st8{fill:#787878;stroke:#000000;stroke-miterlimit:10;}
+	.st9{display:none;}
+]]></style><path class="st5" d="M0 0h350v350H0z" id="white_background"/><g id="_x32_" class="st9"><g class="st6"><path class="st7" d="M169.615 25.623l8.188 193.477"/><path d="M174.817 217.243l3.36 10.708 2.445-10.953z"/></g><g class="st6"><path class="st7" d="M48.527 131.69l169.67 58.254"/><path d="M215.38 192.05l11.195.77-9.31-6.267z"/></g><g class="st6"><path class="st7" d="M217.76 224.34l-81.903-96.71"/><path d="M218.697 220.95l4.79 10.15-9.224-6.395z"/></g><path class="st3" d="M82.413 29.482L14.793 233.9M14.794 233.9L256.438 21.78M256.438 21.78L82.413 29.483"/><ellipse class="st1" cx="175.729" cy="175.459" rx="172.693" ry="172.959"/><g id="_x32__1_" class="st6"><circle class="st8" cx="14.794" cy="233.9" r="6"/><circle class="st8" cx="82.413" cy="29.482" r="6"/><circle class="st8" cx="255.766" cy="21.781" r="6"/><circle class="st0" cx="175.729" cy="175.46" r="6"/></g></g><g id="_x31_"><path class="st4" d="M41.662 281.725l294.653-53.064M336.315 228.66L132.257 9.506M132.257 9.505l-90.595 272.22"/><path class="st7" d="M70.41 140.427l147.473 48.936"/><path d="M71.374 143.81L62 137.636l11.204.656zM215.087 191.496l11.204.657-9.373-6.172z"/><path class="st7" d="M191.825 270.784l-26.763-147.032"/><path d="M194.33 268.314l-.918 11.186-4.8-10.146zM168.275 125.182l-4.8-10.146-.916 11.186z"/><path class="st7" d="M245.534 108.547l-114.03 106.81"/><path d="M242.102 107.78l9.898-5.29-5.926 9.532zM130.965 211.882l-5.925 9.53 9.898-5.29z"/><circle class="st2" cx="174.905" cy="175.111" r="170.97"/><circle class="st8" cx="132.257" cy="9.505" r="6"/><circle class="st8" cx="336.315" cy="228.661" r="6"/><circle class="st8" cx="41.662" cy="281.725" r="6"/><circle class="st0" cx="174.905" cy="175.111" r="6"/></g></svg>

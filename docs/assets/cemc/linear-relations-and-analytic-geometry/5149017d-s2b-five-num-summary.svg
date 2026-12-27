@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 250.7">
+  <defs>
+    <style>
+      .cls-1 {
+        font-family: CambriaMath, 'Cambria Math';
+      }
+
+      .cls-1, .cls-2 {
+        fill: #231f20;
+        font-size: 18px;
+      }
+
+      .cls-3 {
+        stroke: #000;
+      }
+
+      .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9 {
+        fill: none;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-4 {
+        stroke: #f26f70;
+      }
+
+      .cls-4, .cls-5, .cls-6, .cls-8, .cls-9 {
+        stroke-width: 2px;
+      }
+
+      .cls-10 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-2 {
+        font-family: PalatinoLinotype-Roman, 'Palatino Linotype';
+      }
+
+      .cls-11 {
+        fill: #f26f70;
+      }
+
+      .cls-12 {
+        fill: #fff;
+      }
+
+      .cls-5 {
+        stroke-dasharray: 4.95 4.95;
+      }
+
+      .cls-5, .cls-8, .cls-9 {
+        stroke: #4e413b;
+      }
+
+      .cls-13 {
+        letter-spacing: -.08em;
+      }
+
+      .cls-6, .cls-7 {
+        stroke: #4d413b;
+      }
+
+      .cls-8 {
+        stroke-dasharray: 5.02 5.02;
+      }
+    </style>
+  </defs>
+  <g id="unused_assets" data-name="unused assets">
+    <rect class="cls-9" x="167.28" y="161.18" width="58.98" height="31.28" rx="10" ry="10"/>
+    <rect class="cls-9" x="323.11" y="161.18" width="58.98" height="31.28" rx="10" ry="10"/>
+    <rect class="cls-9" x="478.95" y="161.18" width="58.98" height="31.28" rx="10" ry="10"/>
+    <text class="cls-2" transform="translate(186.8 182.27)"><tspan x="0" y="0">Q1</tspan></text>
+    <text class="cls-2" transform="translate(340.91 182.27)"><tspan x="0" y="0">Q2</tspan></text>
+    <text class="cls-2" transform="translate(498.16 182.27)"><tspan x="0" y="0">Q3</tspan></text>
+    <text class="cls-2" transform="translate(360.97 197)"><tspan x="0" y="0">29.5</tspan></text>
+    <g>
+      <line class="cls-9" x1="218.57" y1="204.92" x2="221.07" y2="204.92"/>
+      <line class="cls-5" x1="226.02" y1="204.92" x2="520.56" y2="204.92"/>
+      <line class="cls-9" x1="523.03" y1="204.92" x2="525.53" y2="204.92"/>
+    </g>
+    <g>
+      <line class="cls-9" x1="77.19" y1="80.87" x2="79.69" y2="80.87"/>
+      <line class="cls-8" x1="84.71" y1="80.87" x2="665.1" y2="80.87"/>
+      <line class="cls-9" x1="667.61" y1="80.87" x2="670.11" y2="80.87"/>
+    </g>
+    <rect class="cls-12" x="230.42" y="35.65" width="287.75" height="25.32"/>
+    <text class="cls-2" transform="translate(233.84 52.63)"><tspan x="0" y="0">IQR Interquartile Range 37 - 12 = 25</tspan></text>
+    <rect class="cls-12" x="308.84" y="69.85" width="139.9" height="22.04"/>
+    <text class="cls-2" transform="translate(312.79 85.97)"><tspan x="0" y="0">Range 53 - 5 = 48</tspan></text>
+    <line class="cls-9" x1="218.57" y1="39.61" x2="218.57" y2="54.27"/>
+    <line class="cls-9" x1="531.01" y1="39.61" x2="531.01" y2="54.27"/>
+  </g>
+  <g id="white_background" data-name="white background">
+    <rect class="cls-12" width="700" height="209.64"/>
+  </g>
+  <g id="image">
+    <rect class="cls-6" x="380.5" y="110.88" width="269.5" height="50"/>
+    <text class="cls-2" transform="translate(299.24 141.8)"><tspan x="0" y="0">3</tspan></text>
+    <text class="cls-2" transform="translate(345.5 141.8)"><tspan x="0" y="0">4</tspan></text>
+    <text class="cls-2" transform="translate(391.59 141.8)"><tspan x="0" y="0">4</tspan></text>
+    <text class="cls-2" transform="translate(437.97 141.76)"><tspan x="0" y="0">4</tspan></text>
+    <text class="cls-2" transform="translate(484.14 141.83)"><tspan x="0" y="0">4</tspan></text>
+    <text class="cls-2" transform="translate(253.07 141.8)"><tspan x="0" y="0">3</tspan></text>
+    <text class="cls-2" transform="translate(206.89 142.42)"><tspan x="0" y="0">3</tspan></text>
+    <text class="cls-2" transform="translate(160.77 142.11)"><tspan x="0" y="0">2</tspan></text>
+    <text class="cls-2" transform="translate(114.28 142.42)"><tspan x="0" y="0">2</tspan></text>
+    <text class="cls-2" transform="translate(67.96 141.8)"><tspan x="0" y="0">1</tspan></text>
+    <rect class="cls-7" x="385.2" y="114.06" width="261.27" height="43.65" rx="3.57" ry="3.57"/>
+    <text class="cls-2" transform="translate(128.9 29.82)"><tspan x="0" y="0">Lo</tspan><tspan class="cls-10" x="20.82" y="0">w</tspan><tspan x="35.53" y="0">er Quartile</tspan><tspan x="5.6" y="21.6">25</tspan></text>
+    <text class="cls-2" transform="translate(152.5 45.43) scale(.58)"><tspan x="0" y="0">th</tspan></text>
+    <text class="cls-2" transform="translate(162.03 51.42)"><tspan x="0" y="0" xml:space="preserve"> percentile</tspan></text>
+    <circle class="cls-4" cx="188.95" cy="135.88" r="16.01"/>
+    <circle class="cls-4" cx="511.05" cy="135.88" r="16.01"/>
+    <g>
+      <line class="cls-4" x1="188.95" y1="61.33" x2="188.95" y2="91.4"/>
+      <polygon class="cls-11" points="184.88 88.62 188.95 103.8 193.01 88.62 184.88 88.62"/>
+    </g>
+    <g>
+      <line class="cls-4" x1="511.05" y1="68.05" x2="511.05" y2="91.4"/>
+      <polygon class="cls-11" points="506.99 88.62 511.05 103.8 515.12 88.62 506.99 88.62"/>
+    </g>
+    <text class="cls-2" transform="translate(319.32 32)"><tspan x="0" y="0">Median</tspan></text>
+    <text class="cls-2" transform="translate(450.08 27.48)"><tspan x="0" y="0">Upper Quartile</tspan><tspan x="5.66" y="21.6">75</tspan></text>
+    <text class="cls-2" transform="translate(473.73 43.08) scale(.58)"><tspan x="0" y="0">th</tspan></text>
+    <text class="cls-2" transform="translate(483.27 49.08)"><tspan x="0" y="0" xml:space="preserve"> percentile</tspan></text>
+    <text class="cls-2" transform="translate(32.15 29.82)"><tspan x="0" y="0">Minimum</tspan><tspan class="cls-13" x="17.67" y="21.6">V</tspan><tspan x="29.22" y="21.6">alue</tspan></text>
+    <text class="cls-2" transform="translate(586.26 27.21)"><tspan x="0" y="0">Maximum</tspan><tspan class="cls-13" x="18.96" y="21.6">V</tspan><tspan x="30.51" y="21.6">alue</tspan></text>
+    <g>
+      <line class="cls-4" x1="72.46" y1="61.33" x2="72.46" y2="91.4"/>
+      <polygon class="cls-11" points="68.39 88.62 72.46 103.8 76.52 88.62 68.39 88.62"/>
+    </g>
+    <g>
+      <line class="cls-4" x1="627.85" y1="61.33" x2="627.85" y2="91.4"/>
+      <polygon class="cls-11" points="623.78 88.62 627.85 103.8 631.92 88.62 623.78 88.62"/>
+    </g>
+    <text class="cls-2" transform="translate(530.2 141.9)"><tspan x="0" y="0">4</tspan></text>
+    <text class="cls-2" transform="translate(576.63 141.97)"><tspan x="0" y="0">4</tspan></text>
+    <text class="cls-2" transform="translate(622.7 142.04)"><tspan x="0" y="0">5</tspan></text>
+    <text class="cls-1" transform="translate(150.89 187.03)"><tspan x="0" y="0">3+2 = 2.5</tspan></text>
+    <line class="cls-3" x1="150.63" y1="189.73" x2="184.05" y2="189.73"/>
+    <text class="cls-1" transform="translate(162.36 206.35)"><tspan x="0" y="0">2</tspan></text>
+    <g>
+      <line class="cls-4" x1="350" y1="42.69" x2="350" y2="91.4"/>
+      <polygon class="cls-11" points="345.93 88.62 350 103.8 354.07 88.62 345.93 88.62"/>
+    </g>
+    <text class="cls-1" transform="translate(462.52 184.48)"><tspan x="0" y="0">4+4 = 4</tspan></text>
+    <line class="cls-3" x1="462.26" y1="187.18" x2="495.69" y2="187.18"/>
+    <text class="cls-1" transform="translate(473.99 203.8)"><tspan x="0" y="0">2</tspan></text>
+    <rect class="cls-6" x="50" y="110.88" width="266.98" height="50"/>
+    <rect class="cls-7" x="53.54" y="114.06" width="259.62" height="43.65" rx="3.57" ry="3.57"/>
+    <rect class="cls-6" x="323.11" y="110.88" width="52.17" height="50"/>
+    <rect class="cls-7" x="327.8" y="114.06" width="43.65" height="43.65" rx="3.57" ry="3.57"/>
+  </g>
+</svg>

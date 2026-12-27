@@ -1,0 +1,9 @@
+beautifulsoup4==4.15.0
+certifi==2026.11.20
+lxml==6.2.1
+mkdocs-awesome-nav==3.3.0
+mkdocs-material==9.8.3
+playwright==1.66.1
+requests==2.34.2
+pikepdf==10.19.0
+pillow==13.0.0

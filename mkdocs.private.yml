@@ -1,0 +1,8 @@
+# Local copy with every image, including third-party stock art. Do not publish.
+INHERIT: mkdocs.yml
+site_name: K-12 Math (private copy)
+site_url: http://127.0.0.1:8000/
+docs_dir: private/docs
+site_dir: private/site
+extra:
+  no_pdf: [grade-4, grade-5, grade-6, teacher-resources, grade-7-8, grade-9-11, grade-12]

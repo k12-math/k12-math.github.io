@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="520px"
+	 height="400px" viewBox="0.854 22.499 520 400" enable-background="new 0.854 22.499 520 400" xml:space="preserve">
+<g id="bg">
+	<rect x="0.854" y="22.499" fill="#FFFFFF" width="520" height="400"/>
+</g>
+<g id="grid">
+	<g id="horizontal">
+		<line fill="none" stroke="#AEAEAE" stroke-miterlimit="10" x1="58.959" y1="328.508" x2="506.577" y2="328.508"/>
+		<line fill="none" stroke="#AEAEAE" stroke-miterlimit="10" x1="58.959" y1="279.678" x2="506.577" y2="279.678"/>
+		<line fill="none" stroke="#AEAEAE" stroke-miterlimit="10" x1="58.959" y1="230.729" x2="506.577" y2="230.729"/>
+		<line fill="none" stroke="#AEAEAE" stroke-miterlimit="10" x1="58.959" y1="181.899" x2="506.577" y2="181.899"/>
+		<line fill="none" stroke="#AEAEAE" stroke-miterlimit="10" x1="58.959" y1="132.951" x2="338.77" y2="132.951"/>
+		<line fill="none" stroke="#AEAEAE" stroke-miterlimit="10" x1="58.959" y1="379.123" x2="338.77" y2="379.123"/>
+		<line fill="none" stroke="#AEAEAE" stroke-miterlimit="10" x1="58.959" y1="132.951" x2="506.577" y2="132.951"/>
+		<text transform="matrix(1 0 0 1 166.459 398.9297)" font-family="'PalatinoLinotype-Roman'" font-size="18">1</text>
+		<text transform="matrix(1 0 0 1 278.959 398.9297)" font-family="'PalatinoLinotype-Roman'" font-size="18">2</text>
+		<text transform="matrix(1 0 0 1 390.5 398.9297)" font-family="'PalatinoLinotype-Roman'" font-size="18">3</text>
+		<text transform="matrix(1 0 0 1 501.5 398.9297)" font-family="'PalatinoLinotype-Roman'" font-size="18">4</text>
+		<text transform="matrix(1 0 0 1 41.957 398.9297)" font-family="'PalatinoLinotype-Roman'" font-size="18">0</text>
+		<line fill="none" stroke="#AEAEAE" stroke-miterlimit="10" x1="58.959" y1="84.122" x2="506.577" y2="84.122"/>
+		<line fill="none" stroke="#AEAEAE" stroke-miterlimit="10" x1="58.959" y1="35.174" x2="506.577" y2="35.174"/>
+	</g>
+	<g id="vertical">
+		<line fill="none" stroke="#AEAEAE" stroke-miterlimit="10" x1="338.77" y1="35.174" x2="338.77" y2="377.93"/>
+		<line fill="none" stroke="#AEAEAE" stroke-miterlimit="10" x1="282.742" y1="35.174" x2="282.742" y2="377.93"/>
+		<line fill="none" stroke="#AEAEAE" stroke-miterlimit="10" x1="226.854" y1="35.174" x2="226.854" y2="377.93"/>
+		<line fill="none" stroke="#AEAEAE" stroke-miterlimit="10" x1="170.824" y1="35.174" x2="170.824" y2="377.93"/>
+		<line fill="none" stroke="#AEAEAE" stroke-miterlimit="10" x1="59.048" y1="133.214" x2="59.048" y2="377.93"/>
+		<line fill="none" stroke="#AEAEAE" stroke-miterlimit="10" x1="114.936" y1="35.174" x2="114.936" y2="377.93"/>
+		<text transform="matrix(1 0 0 1 30.457 335.0273)" font-family="'PalatinoLinotype-Roman'" font-size="18">10</text>
+		<text transform="matrix(1 0 0 1 30.457 284.5273)" font-family="'PalatinoLinotype-Roman'" font-size="18">20</text>
+		<text transform="matrix(1 0 0 1 30.457 237.0273)" font-family="'PalatinoLinotype-Roman'" font-size="18">30</text>
+		<text transform="matrix(1 0 0 1 30.457 189.0273)" font-family="'PalatinoLinotype-Roman'" font-size="18">40</text>
+		<text transform="matrix(1 0 0 1 30.457 142.0264)" font-family="'PalatinoLinotype-Roman'" font-size="18">50</text>
+		<text transform="matrix(1 0 0 1 30.457 89.2773)" font-family="'PalatinoLinotype-Roman'" font-size="18">60</text>
+		<text transform="matrix(1 0 0 1 30.457 42.2764)" font-family="'PalatinoLinotype-Roman'" font-size="18">70</text>
+		<line fill="none" stroke="#AEAEAE" stroke-miterlimit="10" x1="506.577" y1="36.368" x2="506.577" y2="379.124"/>
+		<line fill="none" stroke="#AEAEAE" stroke-miterlimit="10" x1="450.689" y1="36.368" x2="450.689" y2="379.124"/>
+		<line fill="none" stroke="#AEAEAE" stroke-miterlimit="10" x1="394.658" y1="36.368" x2="394.658" y2="379.124"/>
+		<line fill="none" stroke="#AEAEAE" stroke-miterlimit="10" x1="338.771" y1="36.368" x2="338.771" y2="379.124"/>
+	</g>
+	<g id="yaxis">
+		<g>
+			<polyline fill="none" stroke="#231F20" stroke-width="3" stroke-miterlimit="10" points="516.877,379.124 57.847,379.124 
+				57.847,29.824 			"/>
+			<g>
+				<polygon fill="#231F20" points="513.596,374.186 512.758,375.07 517.193,379.124 512.758,383.18 513.596,384.063 
+					518.996,379.124 				"/>
+			</g>
+			<g>
+				<polygon fill="#231F20" points="62.869,33.675 61.969,34.499 57.847,30.137 53.724,34.499 52.826,33.675 57.847,28.364 				"/>
+			</g>
+		</g>
+	</g>
+</g>
+<g id="titles">
+	<text transform="matrix(0 -1 1 0 22.4844 318.335)" font-family="'PalatinoLinotype-Roman'" font-size="18">Distance Travelled (km)</text>
+	<text transform="matrix(1 0 0 1 252.9814 416.5664)" font-family="'PalatinoLinotype-Roman'" font-size="18">Time (h)</text>
+</g>
+<g id="Biker_1">
+	<circle fill="#1870B1" stroke="#000000" stroke-miterlimit="10" cx="170.824" cy="279.678" r="7.5"/>
+	<circle fill="#1870B1" stroke="#000000" stroke-miterlimit="10" cx="114.936" cy="328.508" r="7.5"/>
+	<circle fill="#1870B1" stroke="#000000" stroke-miterlimit="10" cx="226.854" cy="230.729" r="7.5"/>
+	<circle fill="#1870B1" stroke="#000000" stroke-miterlimit="10" cx="282.742" cy="181.899" r="7.5"/>
+	<circle fill="#1870B1" stroke="#000000" stroke-miterlimit="10" cx="338.77" cy="133.214" r="7.5"/>
+	<circle fill="#1870B1" stroke="#000000" stroke-miterlimit="10" cx="394.659" cy="84.122" r="7.5"/>
+	<text transform="matrix(1 0 0 1 412.167 72.3345)" fill="#1870B1" font-family="'PalatinoLinotype-Roman'" font-size="21">Biker 1</text>
+</g>
+<g id="Biker_2">
+	<circle fill="#DC2E59" stroke="#000000" stroke-miterlimit="10" cx="394.659" cy="159.247" r="7.5"/>
+	<circle fill="#DC2E59" stroke="#000000" stroke-miterlimit="10" cx="170.824" cy="306.077" r="7.5"/>
+	<circle fill="#DC2E59" stroke="#000000" stroke-miterlimit="10" cx="282.742" cy="230.965" r="7.5"/>
+	<text transform="matrix(1 0 0 1 416.167 151.7476)" fill="#DC2E59" font-family="'PalatinoLinotype-Roman'" font-size="21">Biker 2</text>
+</g>
+</svg>

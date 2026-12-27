@@ -1,0 +1,74 @@
+site_name: K-12 Math
+site_url: https://k12-math.github.io/
+site_description: Free Grade 4–12 mathematics lessons, based on CEMC courseware from the University of Waterloo
+copyright: >-
+  Lessons adapted from <a href="https://cemc.uwaterloo.ca/resources/courseware">CEMC Courseware</a>,
+  University of Waterloo, under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.
+  Not affiliated with or endorsed by the University of Waterloo.
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: en
+  font: false
+  icon:
+    logo: material/math-compass
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      toggle: {icon: material/weather-night, name: Dark mode}
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      toggle: {icon: material/weather-sunny, name: Light mode}
+  features:
+    - navigation.indexes
+    - navigation.prune
+    - navigation.path
+    - navigation.footer
+    - navigation.top
+    - search.highlight
+
+plugins:
+  - search
+  - awesome-nav
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - sane_lists
+  - tables
+  - toc: {permalink: true, toc_depth: 3}
+  - pymdownx.details
+  - pymdownx.fancylists
+  - pymdownx.arithmatex: {generic: true}
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.superfences:
+      custom_fences:
+        - name: geogebra
+          class: geogebra
+          format: !!python/name:pymdownx.superfences.fence_div_format
+        - name: desmos
+          class: desmos
+          format: !!python/name:pymdownx.superfences.fence_div_format
+
+extra:
+  # Folders without PDF files: no download button, and build_pdf.py skips them.
+  no_pdf: [grade-4, grade-5, grade-6, teacher-resources, grade-7-8, grade-9-11, grade-12]
+
+extra_css:
+  - assets/katex/katex.min.css
+  - assets/css/site.css
+extra_javascript:
+  - assets/katex/katex.min.js
+  - assets/katex/auto-render.min.js
+  - assets/js/site.js
+
+validation:
+  links: {not_found: warn, anchors: info, unrecognized_links: info}

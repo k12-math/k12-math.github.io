@@ -1,0 +1,18 @@
+{
+ "course": "grade-7-8-mathematics",
+ "unit_no": 12,
+ "unit": "Course Information",
+ "lesson_no": 1,
+ "title": "Curriculum Connections",
+ "source": "https://courseware.cemc.uwaterloo.ca/27/74/assignments/580",
+ "sections": [
+  {
+   "name": "Curriculum Connections",
+   "html": "<div class=\"course-info\">\n<h2>Curriculum Connections</h2>\n<p>This course includes all of the topics typically taught in Canadian Grade 7 or Grade 8 mathematics curricula and, in some instances, extends ideas beyond grade level. While the course does group the various units into similar themes (or strands), as the course progresses, previous concepts are integrated into the new material to encourage connections between topics.</p>\n<h3>Themes</h3>\n<p>The letter at the end of the unit name indicates its theme.</p>\n<p>Examples include the following:</p>\n<ul>\n<li>Representing and Comparing Numbers (N)</li>\n<li>Bisectors and Properties of Shapes (G)</li>\n<li>Representing Patterns (A)</li>\n<li>Data Collection and Graphs (D)</li>\n</ul>\n<p class=\"first\">The following list of key words indicates the broad topics in each theme:</p>\n<div class=\"row\">\n<div class=\"col-xs-3\">\n<div class=\"panel daNg panel-default\">\n<div class=\"panel-heading\">\n<h3 class=\"panel-title\"><span>N</span></h3>\n</div>\n<div class=\"panel-body\">\n<ul>\n<li>Number Sense</li>\n<li>Numeration</li>\n<li>Numbers</li>\n</ul>\n</div>\n</div>\n</div>\n<div class=\"col-xs-3\">\n<div class=\"panel danG panel-default\">\n<div class=\"panel-heading\">\n<h3 class=\"panel-title\">G</h3>\n</div>\n<div class=\"panel-body\">\n<ul>\n<li>Geometry</li>\n<li>Spacial Sense</li>\n<li>Measurement</li>\n<li>Shape and Space</li>\n</ul>\n</div>\n</div>\n</div>\n<div class=\"col-xs-3\">\n<div class=\"panel dAng panel-default\">\n<div class=\"panel-heading\">\n<h3 class=\"panel-title\">A</h3>\n</div>\n<div class=\"panel-body\">\n<ul>\n<li>Algebra</li>\n<li>Patterning</li>\n<li>Relations</li>\n</ul>\n</div>\n</div>\n</div>\n<div class=\"col-xs-3\">\n<div class=\"panel Dang panel-default\">\n<div class=\"panel-heading\">\n<h3 class=\"panel-title\">D</h3>\n</div>\n<div class=\"panel-body\">\n<ul>\n<li>Data Management</li>\n<li>Probability</li>\n<li>Statistics</li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n<p class=\"citation\">Sources: Female - LuminaStock/iStock/Thinkstock; Building - Jule_Berlin/iStock/Thinkstock; Sunflower - Racide/iStock/Getty Images Plus; Dice - Dice - BrianAJackson/iStock/Getty Images</p>\n<h3>The Grade 7 and Grade 8 Division</h3>\n<p>To allow for as much flexibility as possible, this courseware has been developed as a single course containing all Grade 7 and Grade 8 topics. Within each unit, you can choose which topics to cover in Grade 7, Grade 8, or both, based on your curriculum guidelines. The lessons in a unit are grouped into two parts, Part A and Part B, which can be viewed as a division of grade level if desired.</p>\n<p style=\"font-size: 24px;  text-align: center;\"><strong>Part A</strong> \\(\\Longleftrightarrow \\) <strong>Grade 7*</strong></p>\n<p style=\"font-size: 24px;  text-align: center;\"><strong>Part B</strong> \\(\\Longleftrightarrow \\) <strong>Grade 8*</strong></p>\n<p class=\"citation\">*generally follows the Ontario mathematics curriculum for each grade, with a few exceptions</p>\n</div>"
+  }
+ ],
+ "unit_intro": "",
+ "pages": [
+  "Curriculum Connections"
+ ]
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200"><style><![CDATA[
+	.st0{display:inline;fill:none;stroke:#000000;stroke-miterlimit:10;}
+	.st1{display:inline;fill:none;stroke:#000000;stroke-width:3;stroke-miterlimit:10;}
+	.st2{fill:none;stroke:#000000;stroke-width:3;stroke-miterlimit:10;}
+	.st3{fill:none;stroke:#000000;stroke-miterlimit:10;}
+	.st4{fill:#FFFFFF;}
+	.st5{display:none;}
+]]></style><path class="st4" d="M0 0h200v200H0z" id="white_backgroudn"/><g id="Layer_1" class="st5"><path id="XMLID_6_" class="st1" d="M20.99 83.637L100 4.627l79.01 79.01v67.884l-46.283 43.852H20.99z"/><path id="XMLID_1_" class="st0" d="M20.99 173.372h22v22h-22z"/><path id="XMLID_2_" class="st0" d="M100.188 4.496l11 11-11 11-11-11z"/></g><g id="Layer_2"><path id="XMLID_4_" class="st2" d="M49.113 9.893L10.875 159.62v30.487h35.87L189.125 49.1V9.894z"/><path id="XMLID_3_" class="st3" d="M11.226 167.757h22v22h-22z"/><path id="XMLID_5_" class="st3" d="M167.125 9.893h22v22h-22z"/></g><g id="Layer_3" class="st5"><path id="XMLID_13_" class="st1" d="M191.417 58.234L129.5 182.947h-59L8.584 58.234v-41.18h182.834z"/><path id="XMLID_7_" class="st0" d="M8.583 17.053h22v22h-22z"/><path id="XMLID_8_" class="st0" d="M169.417 17.053h22v22h-22z"/></g></svg>

@@ -1,0 +1,18 @@
+{
+ "course": "grade-7-8-mathematics",
+ "unit_no": 12,
+ "unit": "Course Information",
+ "lesson_no": 2,
+ "title": "Prerequisites",
+ "source": "https://courseware.cemc.uwaterloo.ca/27/74/assignments/581",
+ "sections": [
+  {
+   "name": "Prerequisites",
+   "html": "<div class=\"course-info\">\n<h2>Prerequisites</h2>\n<h3>Unit Dependencies</h3>\n<p>The units have been ordered to ensure that you meet all necessary prerequisites; however, we encourage you to rearrange the units to suit your needs.</p>\n<p>The following diagram displays the connections and dependencies between the units in this course. You can use this diagram as a guide if you choose to cover the units in a different order.</p>\n<p style=\"text-align: center;\"><img alt=\"A flow chart detailing the dependencies between all of the units.\" src=\"https://content-cdn.mobius.cloud/cemc_prod_8941053c/Gr78000/units/Course-Information/UnitDependenciesChart.svg\" style=\"width: 750px; height: 585px;\"/></p>\n<h3>Part A and Part B Dependencies Between Units</h3>\n<p>Units are divided into two parts, Part A and Part B.</p>\n<p style=\"text-align: center;\"><img alt=\"\" src=\"https://content-cdn.mobius.cloud/cemc_prod_8941053c/Gr78000/units/Course-Information/PartAB.svg\" style=\"width: 180px; height: 178px;\"/></p>\n<p>It is suggested that you cover Part A of Unit 1 before Part A of Unit 2, but there is no need to cover Part B of Unit 1 before Part A of Unit 2. While this is not a requirement, you may choose to complete the lessons within a unit in the order given (Part A then Part B).</p>\n<h3>Possible Pathways</h3>\n<p>One pathway through the course content is as follows:</p>\n<ul>\n<li>Progress through the units in the order given or in any order that respects the unit dependencies diagram. If in Grade 7, cover only the Part A lessons; if in Grade 8, cover the Part B lessons (using a selection of Part A lessons for review, if needed).</li>\n</ul>\n<p>Many other pathways are possible, but may require you to fill in some prerequisite material on your own.</p>\n</div>"
+  }
+ ],
+ "unit_intro": "",
+ "pages": [
+  "Prerequisites"
+ ]
+}

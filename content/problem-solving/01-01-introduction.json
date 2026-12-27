@@ -1,0 +1,18 @@
+{
+ "course": "problem-solving",
+ "unit_no": 1,
+ "unit": "Introduction",
+ "lesson_no": 1,
+ "title": "Introduction",
+ "source": "https://courseware.cemc.uwaterloo.ca/40/122/assignments/1030",
+ "sections": [
+  {
+   "name": "Welcome video (3:30)",
+   "html": "<h1>Welcome video</h1>\n<p>\n<video alt=\"\" class=\"mElem-selected\" controls=\"true\" src=\"/web/Problem001/Public_Html/1-PlayingWithProblems/open-welcome-video.mp4\" width=\"800\"><track kind=\"subtitles\" label=\"English\" src=\"/web/Problem001/Public_Html/1-PlayingWithProblems/open-problem-solving.vtt\" srclang=\"en\"> </track></video>\n</p>\n<p style=\"text-align: right; width: 800px;\"><a href=\"/web/Problem001/Public_Html/1-PlayingWithProblems/open-welcome-video-transcript.html\" target=\"_blank\">Transcript: Welcome video</a></p>"
+  }
+ ],
+ "unit_intro": "In this unit we solve one difficult problem and some easier variations of the problem. Through the development of the solutions we begin to think about problem solving strategies and techniques that will be formalized in the next unit.",
+ "pages": [
+  "Welcome video (3:30)"
+ ]
+}

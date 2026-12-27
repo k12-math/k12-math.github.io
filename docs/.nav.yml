@@ -1,0 +1,11 @@
+nav:
+  - index.md
+  - grade-4
+  - grade-5
+  - grade-6
+  - grade-7-8
+  - grade-9-11
+  - grade-12
+  - teacher-resources
+  - interactive-graphs.md
+  - "*"

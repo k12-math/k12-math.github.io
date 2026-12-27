@@ -1,0 +1,14 @@
+[
+ {"id":"456","platform":"hive","grade":"grade-4-6","slug":"grade-4-5-6-mathematics","title":"Grade 4/5/6 Mathematics","url":"https://hive.uwaterloo.ca/course/grade-456-mathematics-courseware"},
+ {"id":"27","platform":"mobius","grade":"grade-7-8","slug":"grade-7-8-mathematics","title":"Grade 7/8 Mathematics"},
+ {"id":"41","platform":"mobius","grade":"grade-9-11","slug":"number-sense-and-algebraic-expressions","title":"Number Sense and Algebraic Expressions"},
+ {"id":"42","platform":"mobius","grade":"grade-9-11","slug":"linear-relations-and-analytic-geometry","title":"Linear Relations, Analytic Geometry, and Statistics"},
+ {"id":"46","platform":"mobius","grade":"grade-9-11","slug":"measurement-geometry-and-trigonometry","title":"Measurement, Geometry, and Trigonometry"},
+ {"id":"43","platform":"mobius","grade":"grade-9-11","slug":"quadratic-relations","title":"Quadratic Relations"},
+ {"id":"44","platform":"mobius","grade":"grade-9-11","slug":"introduction-to-functions","title":"Introduction to Functions"},
+ {"id":"45","platform":"mobius","grade":"grade-9-11","slug":"sequences-series-and-financial-literacy","title":"Sequences, Series, and Financial Literacy"},
+ {"id":"47","platform":"mobius","grade":"grade-9-11","slug":"exponential-and-trigonometric-functions","title":"Exponential and Trigonometric Functions"},
+ {"id":"40","platform":"mobius","grade":"grade-9-11","slug":"problem-solving","title":"Problem Solving and Mathematical Discovery"},
+ {"id":"8","platform":"mobius","grade":"grade-12","slug":"advanced-functions-and-pre-calculus","title":"Advanced Functions and Pre-Calculus"},
+ {"id":"11","platform":"mobius","grade":"grade-12","slug":"calculus-and-vectors","title":"Calculus and Vectors"}
+]

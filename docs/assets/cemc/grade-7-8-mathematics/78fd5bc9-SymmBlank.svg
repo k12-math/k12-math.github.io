@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.3, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="350px"
+	 height="280px" viewBox="0 0 350 280" enable-background="new 0 0 350 280" xml:space="preserve">
+<g id="ALL_1_">
+	<g id="Layer_4">
+		<rect fill="#FFFFFF" width="350" height="280"/>
+	</g>
+</g>
+<g id="Eq">
+	<g>
+		<g>
+			<line fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" x1="175" y1="8.062" x2="175" y2="9.562"/>
+			<polyline fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" stroke-dasharray="2.9823,2.9823" points="
+				175,12.544 175,261.914 175,273.493 			"/>
+			<line fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" x1="175" y1="274.984" x2="175" y2="276.484"/>
+		</g>
+	</g>
+	<g>
+		<g>
+			<line fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" x1="33.361" y1="253.294" x2="34.66" y2="252.544"/>
+			
+				<line fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" stroke-dasharray="3.0115,3.0115" x1="37.268" y1="251.037" x2="281.077" y2="110.172"/>
+			
+				<line fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" x1="282.381" y1="109.418" x2="283.68" y2="108.668"/>
+		</g>
+	</g>
+	<g>
+		<g>
+			
+				<line fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" x1="316.536" y1="253.445" x2="315.238" y2="252.693"/>
+			
+				<line fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" stroke-dasharray="3.0071,3.0071" x1="312.637" y1="251.185" x2="69.393" y2="110.174"/>
+			<line fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" x1="68.092" y1="109.42" x2="66.794" y2="108.668"/>
+		</g>
+	</g>
+	<polygon fill="none" stroke="#000000" stroke-width="3" stroke-miterlimit="10" points="316.539,253.214 174.999,8.062 
+		33.462,253.214 	"/>
+	<line fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" x1="111.188" y1="134.388" x2="98.198" y2="126.888"/>
+	
+		<line fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" x1="239.252" y1="134.388" x2="252.242" y2="126.888"/>
+	<line fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" x1="175" y1="260.714" x2="175" y2="245.714"/>
+</g>
+<g id="Isc" display="none">
+	<polyline display="inline" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" points="175,6.623 175,262.957 
+		175,277.667 	"/>
+	<polygon display="inline" fill="none" stroke="#000000" stroke-width="3" stroke-miterlimit="10" points="279.278,253.331 
+		175,6.623 70.723,253.331 	"/>
+	
+		<line display="inline" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" x1="234.387" y1="127.784" x2="220.043" y2="132.17"/>
+	
+		<line display="inline" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" x1="115.646" y1="127.784" x2="129.99" y2="132.17"/>
+</g>
+</svg>

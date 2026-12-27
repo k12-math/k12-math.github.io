@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: #f26f70;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8 {
+        fill: none;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-1, .cls-3, .cls-4, .cls-6, .cls-7 {
+        stroke-width: 2px;
+      }
+
+      .cls-9 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-10 {
+        fill: #231f20;
+        font-family: PalatinoLinotype-Roman, 'Palatino Linotype';
+        font-size: 18px;
+      }
+
+      .cls-11 {
+        fill: #f26f70;
+      }
+
+      .cls-12 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        stroke-dasharray: 4.33 4.33;
+      }
+
+      .cls-2, .cls-4, .cls-5, .cls-8 {
+        stroke: #4d413b;
+      }
+
+      .cls-2, .cls-8 {
+        stroke-width: 1.87px;
+      }
+
+      .cls-3 {
+        stroke-dasharray: 4.95 4.95;
+      }
+
+      .cls-3, .cls-6, .cls-7 {
+        stroke: #4e413b;
+      }
+
+      .cls-6 {
+        stroke-dasharray: 5.02 5.02;
+      }
+    </style>
+  </defs>
+  <g id="white_background" data-name="white background">
+    <rect class="cls-12" width="700" height="300"/>
+  </g>
+  <g id="Layer_2" data-name="Layer 2">
+    <rect class="cls-4" x="50" y="138.14" width="600" height="50"/>
+    <g>
+      <line class="cls-8" x1="350" y1="184.96" x2="350" y2="182.63"/>
+      <line class="cls-2" x1="350" y1="178.3" x2="350" y2="145.81"/>
+      <line class="cls-8" x1="350" y1="143.65" x2="350" y2="141.31"/>
+    </g>
+    <text class="cls-10" transform="translate(369.83 169.06)"><tspan x="0" y="0">32</tspan></text>
+    <text class="cls-10" transform="translate(432.01 169.06)"><tspan x="0" y="0">36</tspan></text>
+    <text class="cls-10" transform="translate(494.19 169.06)"><tspan x="0" y="0">37</tspan></text>
+    <text class="cls-10" transform="translate(556.38 169.06)"><tspan x="0" y="0">51</tspan></text>
+    <text class="cls-10" transform="translate(618.56 169.06)"><tspan x="0" y="0">53</tspan></text>
+    <text class="cls-10" transform="translate(307.64 169.06)"><tspan x="0" y="0">27</tspan></text>
+    <text class="cls-10" transform="translate(245.46 169.06)"><tspan x="0" y="0">17</tspan></text>
+    <text class="cls-10" transform="translate(183.27 169.06)"><tspan x="0" y="0">12</tspan></text>
+    <text class="cls-10" transform="translate(121.09 169.06)"><tspan x="0" y="0">9</tspan></text>
+    <text class="cls-10" transform="translate(67.9 169.06)"><tspan x="0" y="0">5</tspan></text>
+    <rect class="cls-5" x="53.54" y="141.31" width="592.92" height="43.65" rx="3.57" ry="3.57"/>
+    <text class="cls-10" transform="translate(132.87 73.77)"><tspan x="0" y="0">Lo</tspan><tspan class="cls-9" x="20.82" y="0">w</tspan><tspan x="35.53" y="0">er Quartile</tspan></text>
+    <circle class="cls-1" cx="192.93" cy="163.14" r="18.27"/>
+    <circle class="cls-1" cx="502.59" cy="163.14" r="18.27"/>
+    <g>
+      <line class="cls-1" x1="191.93" y1="88.59" x2="191.93" y2="111.93"/>
+      <polygon class="cls-11" points="187.86 109.16 191.93 124.34 195.99 109.16 187.86 109.16"/>
+    </g>
+    <g>
+      <line class="cls-1" x1="348.76" y1="88.59" x2="348.76" y2="111.93"/>
+      <polygon class="cls-11" points="344.69 109.16 348.76 124.34 352.83 109.16 344.69 109.16"/>
+    </g>
+    <g>
+      <line class="cls-1" x1="501.59" y1="88.59" x2="501.59" y2="111.93"/>
+      <polygon class="cls-11" points="497.52 109.16 501.59 124.34 505.66 109.16 497.52 109.16"/>
+    </g>
+    <text class="cls-10" transform="translate(315.17 73.77)"><tspan x="0" y="0">Median</tspan></text>
+    <text class="cls-10" transform="translate(440.25 73.77)"><tspan x="0" y="0">Upper Quartile</tspan></text>
+    <rect class="cls-7" x="160.44" y="10.81" width="58.98" height="31.28" rx="10" ry="10"/>
+    <rect class="cls-7" x="316.27" y="10.81" width="58.98" height="31.28" rx="10" ry="10"/>
+    <rect class="cls-7" x="472.1" y="10.81" width="58.98" height="31.28" rx="10" ry="10"/>
+    <text class="cls-10" transform="translate(53.44 73.77)"><tspan x="0" y="0">Min</tspan></text>
+    <text class="cls-10" transform="translate(608.15 73.77)"><tspan x="0" y="0">Max</tspan></text>
+    <text class="cls-10" transform="translate(179.66 31.89)"><tspan x="0" y="0">Q1</tspan></text>
+    <text class="cls-10" transform="translate(334.06 31.89)"><tspan x="0" y="0">Q2</tspan></text>
+    <text class="cls-10" transform="translate(491.32 31.89)"><tspan x="0" y="0">Q3</tspan></text>
+    <g>
+      <line class="cls-1" x1="70.46" y1="88.59" x2="70.46" y2="111.93"/>
+      <polygon class="cls-11" points="66.39 109.16 70.46 124.34 74.52 109.16 66.39 109.16"/>
+    </g>
+    <g>
+      <line class="cls-1" x1="626.86" y1="88.59" x2="626.86" y2="111.93"/>
+      <polygon class="cls-11" points="622.79 109.16 626.86 124.34 630.92 109.16 622.79 109.16"/>
+    </g>
+    <text class="cls-10" transform="translate(335.76 212.25)"><tspan x="0" y="0">29.5</tspan></text>
+    <g>
+      <line class="cls-7" x1="197.41" y1="240.5" x2="199.91" y2="240.5"/>
+      <line class="cls-3" x1="204.86" y1="240.5" x2="499.39" y2="240.5"/>
+      <line class="cls-7" x1="501.87" y1="240.5" x2="504.37" y2="240.5"/>
+    </g>
+    <g>
+      <line class="cls-7" x1="53.54" y1="273.84" x2="56.04" y2="273.84"/>
+      <line class="cls-6" x1="61.06" y1="273.84" x2="641.45" y2="273.84"/>
+      <line class="cls-7" x1="643.96" y1="273.84" x2="646.46" y2="273.84"/>
+    </g>
+    <rect class="cls-12" x="206.77" y="228.61" width="287.75" height="25.32"/>
+    <text class="cls-10" transform="translate(210.2 245.6)"><tspan x="0" y="0">IQR Interquartile Range 37 - 12 = 25</tspan></text>
+    <rect class="cls-12" x="285.19" y="262.82" width="139.9" height="22.04"/>
+    <text class="cls-10" transform="translate(289.14 278.94)"><tspan x="0" y="0">Range 53 - 5 = 48</tspan></text>
+    <line class="cls-7" x1="194.93" y1="232.58" x2="194.93" y2="247.23"/>
+    <line class="cls-7" x1="507.37" y1="232.58" x2="507.37" y2="247.23"/>
+    <line class="cls-7" x1="53.54" y1="265.84" x2="53.54" y2="280.5"/>
+    <line class="cls-7" x1="646.46" y1="265.84" x2="646.46" y2="280.5"/>
+  </g>
+</svg>

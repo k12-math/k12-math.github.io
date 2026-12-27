@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="570" height="100" viewBox="0 0 570 100">
+  <symbol id="a" viewBox="4.875 -30.485 84.283 80.294">
+    <path fill="#DC2E59" d="M66.37 49.81c1.192 0 2.46-.065 3.818-.197 8.256-.806 17.804-8.366 18.97-22.853v-4.82C88.074 8.073 77.605-9.03 47.015-30.486 16.423-9.03 5.958 8.075 4.875 21.938v4.82c1.163 14.487 10.71 22.048 18.967 22.854 1.357.132 2.626.196 3.817.196 9.54 0 14.116-4.123 19.355-10.367 5.24 6.246 9.814 10.37 19.356 10.37"/>
+  </symbol>
+  <path fill="#FFF" d="M0 0h570v100H0z"/>
+  <use xlink:href="#a" width="84.283" height="80.294" x="4.875" y="-30.485" transform="matrix(.458 0 0 -.458 .772 33.135)" overflow="visible"/>
+  <use xlink:href="#a" width="84.283" height="80.294" x="4.875" y="-30.485" transform="matrix(.458 0 0 -.458 43.19 33.135)" overflow="visible"/>
+  <use xlink:href="#a" width="84.283" height="80.294" x="4.875" y="-30.485" transform="matrix(.458 0 0 -.458 .772 72.642)" overflow="visible"/>
+  <use xlink:href="#a" width="84.283" height="80.294" x="4.875" y="-30.485" transform="matrix(.458 0 0 -.458 127.574 33.543)" overflow="visible"/>
+  <use xlink:href="#a" width="84.283" height="80.294" x="4.875" y="-30.485" transform="matrix(.458 0 0 -.458 169.992 33.543)" overflow="visible"/>
+  <use xlink:href="#a" width="84.283" height="80.294" x="4.875" y="-30.485" transform="matrix(.458 0 0 -.458 127.574 73.05)" overflow="visible"/>
+  <use xlink:href="#a" width="84.283" height="80.294" x="4.875" y="-30.485" transform="matrix(.458 0 0 -.458 169.992 71.686)" overflow="visible"/>
+  <use xlink:href="#a" width="84.283" height="80.294" x="4.875" y="-30.485" transform="matrix(.458 0 0 -.458 264.237 32.995)" overflow="visible"/>
+  <use xlink:href="#a" width="84.283" height="80.294" x="4.875" y="-30.485" transform="matrix(.458 0 0 -.458 264.237 72.502)" overflow="visible"/>
+  <use xlink:href="#a" width="84.283" height="80.294" x="4.875" y="-30.485" transform="matrix(.458 0 0 -.458 305.583 32.995)" overflow="visible"/>
+  <use xlink:href="#a" width="84.283" height="80.294" x="4.875" y="-30.485" transform="matrix(.458 0 0 -.458 348 32.995)" overflow="visible"/>
+  <use xlink:href="#a" width="84.283" height="80.294" x="4.875" y="-30.485" transform="matrix(.458 0 0 -.458 305.583 72.502)" overflow="visible"/>
+  <use xlink:href="#a" width="84.283" height="80.294" x="4.875" y="-30.485" transform="matrix(.458 0 0 -.458 442.77 30.815)" overflow="visible"/>
+  <use xlink:href="#a" width="84.283" height="80.294" x="4.875" y="-30.485" transform="matrix(.458 0 0 -.458 485.185 30.815)" overflow="visible"/>
+  <use xlink:href="#a" width="84.283" height="80.294" x="4.875" y="-30.485" transform="matrix(.458 0 0 -.458 442.77 70.322)" overflow="visible"/>
+  <use xlink:href="#a" width="84.283" height="80.294" x="4.875" y="-30.485" transform="matrix(.458 0 0 -.458 485.185 68.957)" overflow="visible"/>
+  <use xlink:href="#a" width="84.283" height="80.294" x="4.875" y="-30.485" transform="matrix(.458 0 0 -.458 527.66 31.496)" overflow="visible"/>
+  <use xlink:href="#a" width="84.283" height="80.294" x="4.875" y="-30.485" transform="matrix(.458 0 0 -.458 527.66 69.64)" overflow="visible"/>
+</svg>

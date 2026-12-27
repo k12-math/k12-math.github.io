@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 549.39 599.73">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: -.04em;
+      }
+
+      .cls-2 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-3 {
+        font-family: PalatinoLinotype-Roman, 'Palatino Linotype';
+        font-size: 18px;
+      }
+
+      .cls-3, .cls-4 {
+        fill: #231f20;
+      }
+
+      .cls-5 {
+        stroke: #f26f70;
+      }
+
+      .cls-5, .cls-6 {
+        fill: none;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-7 {
+        fill: #fff;
+      }
+
+      .cls-8 {
+        letter-spacing: -.08em;
+      }
+
+      .cls-6 {
+        stroke: #231f20;
+      }
+    </style>
+  </defs>
+  <g id="bg">
+    <rect class="cls-7" width="549.39" height="599.73"/>
+  </g>
+  <g id="image">
+    <text class="cls-3" transform="translate(107.99 17.79)"><tspan x="0" y="0">Group</tspan><tspan class="cls-1" x="52.35" y="0"> </tspan><tspan x="56.2" y="0">A</tspan></text>
+    <text class="cls-3" transform="translate(374.22 17.79)"><tspan x="0" y="0">Group B</tspan></text>
+    <text class="cls-3" transform="translate(33.25 42.11)"><tspan x="0" y="0">1</tspan><tspan x="0" y="21.6">2</tspan><tspan x="0" y="43.2">3</tspan><tspan x="0" y="64.8">4</tspan><tspan x="0" y="86.4">5</tspan><tspan x="0" y="108">6</tspan><tspan x="0" y="129.6">7</tspan><tspan x="0" y="151.2">8</tspan><tspan x="0" y="172.8">9</tspan><tspan x="0" y="194.4">10</tspan><tspan x="0" y="216">11</tspan><tspan x="0" y="237.6">12</tspan><tspan x="0" y="259.2">13</tspan><tspan x="0" y="280.8">14</tspan><tspan x="0" y="302.4">15</tspan><tspan x="0" y="324">16</tspan><tspan x="0" y="345.6">17</tspan><tspan x="0" y="367.2">18</tspan><tspan x="0" y="388.8">19</tspan><tspan x="0" y="410.4">20</tspan><tspan x="0" y="432">21</tspan><tspan x="0" y="453.6">22</tspan><tspan x="0" y="475.2">23</tspan><tspan x="0" y="496.8">24</tspan><tspan x="0" y="518.4">25</tspan></text>
+    <line class="cls-6" x1="82.03" x2="82.03" y2="568.39"/>
+    <text class="cls-3" transform="translate(137.91 41.79)"><tspan x="0" y="0">8</tspan><tspan x="-4.5" y="21.6">11</tspan><tspan x="-4.5" y="43.2">12</tspan><tspan x="-4.5" y="64.8">12</tspan><tspan x="-4.5" y="86.4">13</tspan><tspan x="-4.5" y="108">14</tspan><tspan x="-4.5" y="129.6">14</tspan><tspan x="-4.5" y="151.2">15</tspan><tspan x="-4.5" y="172.8">15</tspan><tspan x="-4.5" y="194.4">15</tspan><tspan x="-4.5" y="216">15</tspan><tspan x="-4.5" y="237.6">16</tspan><tspan x="-4.5" y="259.2">16</tspan><tspan x="-4.5" y="280.8">17</tspan><tspan x="-4.5" y="302.4">17</tspan><tspan x="-4.5" y="324">17</tspan><tspan x="-4.5" y="345.6">18</tspan><tspan x="-4.5" y="367.2">18</tspan><tspan x="-4.5" y="388.8">19</tspan><tspan x="-4.5" y="410.4">19</tspan><tspan x="-4.5" y="432">19</tspan><tspan x="-4.5" y="453.6">20</tspan><tspan x="-4.5" y="475.2">20</tspan><tspan x="-4.5" y="496.8">20</tspan><tspan x="-4.5" y="518.4">20</tspan></text>
+    <g>
+      <line class="cls-6" x1="163.52" y1="36.29" x2="228.04" y2="36.29"/>
+      <path class="cls-4" d="M157.48,36.29c2.84,1.05,6.36,2.85,8.55,4.76l-1.72-4.76,1.72-4.75c-2.18,1.9-5.71,3.7-8.55,4.75Z"/>
+    </g>
+    <text class="cls-3" transform="translate(404.91 41.79)"><tspan x="0" y="0">5</tspan><tspan x="0" y="21.6">6</tspan><tspan x="0" y="43.2">7</tspan><tspan x="0" y="64.8">8</tspan><tspan x="0" y="86.4">9</tspan><tspan x="0" y="108">9</tspan><tspan x="-4.5" y="129.6">10</tspan><tspan x="-4.5" y="151.2">10</tspan><tspan x="-4.5" y="172.8">11</tspan><tspan x="-4.5" y="194.4">11</tspan><tspan x="-4.5" y="216">11</tspan><tspan x="-4.5" y="237.6">11</tspan><tspan x="-4.5" y="259.2">11</tspan><tspan x="-4.5" y="280.8">11</tspan><tspan x="-4.5" y="302.4">12</tspan><tspan x="-4.5" y="324">12</tspan><tspan x="-4.5" y="345.6">12</tspan><tspan x="-4.5" y="367.2">13</tspan><tspan x="-4.5" y="388.8">14</tspan><tspan x="-4.5" y="410.4">15</tspan><tspan x="-4.5" y="432">16</tspan><tspan x="-4.5" y="453.6">17</tspan><tspan x="-4.5" y="475.2">18</tspan><tspan x="-4.5" y="496.8">18</tspan><tspan x="-4.5" y="518.4">19</tspan></text>
+    <text class="cls-3" transform="translate(234.4 36.29)"><tspan x="0" y="0">Minimum</tspan><tspan class="cls-8" x="17.67" y="21.6">V</tspan><tspan x="29.22" y="21.6">alue</tspan></text>
+    <g>
+      <line class="cls-6" x1="384.95" y1="36.55" x2="320.43" y2="36.55"/>
+      <path class="cls-4" d="M390.98,36.55c-2.84-1.05-6.36-2.85-8.55-4.76l1.72,4.76-1.72,4.75c2.18-1.9,5.71-3.7,8.55-4.75Z"/>
+    </g>
+    <g>
+      <line class="cls-6" x1="163.52" y1="154.64" x2="228.04" y2="154.64"/>
+      <path class="cls-4" d="M157.48,154.64c2.84,1.05,6.36,2.85,8.55,4.76l-1.72-4.76,1.72-4.75c-2.18,1.9-5.71,3.7-8.55,4.75Z"/>
+    </g>
+    <text class="cls-3" transform="translate(249.08 154.64)"><tspan x="0" y="0">Lo</tspan><tspan class="cls-2" x="20.82" y="0">w</tspan><tspan x="35.53" y="0">er</tspan><tspan x="-7.41" y="21.6">Quartile</tspan></text>
+    <g>
+      <line class="cls-6" x1="384.95" y1="154.9" x2="320.43" y2="154.9"/>
+      <path class="cls-4" d="M390.98,154.9c-2.84-1.05-6.36-2.85-8.55-4.76l1.72,4.76-1.72,4.75c2.18-1.9,5.71-3.7,8.55-4.75Z"/>
+    </g>
+    <g>
+      <line class="cls-6" x1="163.52" y1="295.47" x2="228.04" y2="295.47"/>
+      <path class="cls-4" d="M157.48,295.47c2.84,1.05,6.36,2.85,8.55,4.76l-1.72-4.76,1.72-4.75c-2.18,1.9-5.71,3.7-8.55,4.75Z"/>
+    </g>
+    <text class="cls-3" transform="translate(244.03 301.47)"><tspan x="0" y="0">Median</tspan></text>
+    <g>
+      <line class="cls-6" x1="384.95" y1="295.74" x2="320.43" y2="295.74"/>
+      <path class="cls-4" d="M390.98,295.74c-2.84-1.05-6.36-2.85-8.55-4.76l1.72,4.76-1.72,4.75c2.18-1.9,5.71-3.7,8.55-4.75Z"/>
+    </g>
+    <g>
+      <line class="cls-6" x1="163.52" y1="434.29" x2="228.04" y2="434.29"/>
+      <path class="cls-4" d="M157.48,434.29c2.84,1.05,6.36,2.85,8.55,4.76l-1.72-4.76,1.72-4.75c-2.18,1.9-5.71,3.7-8.55,4.75Z"/>
+    </g>
+    <text class="cls-3" transform="translate(249.02 434.29)"><tspan x="0" y="0">Upper</tspan><tspan x="-7.36" y="21.6">Quartile</tspan></text>
+    <g>
+      <line class="cls-6" x1="384.95" y1="434.56" x2="320.43" y2="434.56"/>
+      <path class="cls-4" d="M390.98,434.56c-2.84-1.05-6.36-2.85-8.55-4.76l1.72,4.76-1.72,4.75c2.18-1.9,5.71-3.7,8.55-4.75Z"/>
+    </g>
+    <g>
+      <line class="cls-6" x1="163.52" y1="552.86" x2="228.04" y2="552.86"/>
+      <path class="cls-4" d="M157.48,552.86c2.84,1.05,6.36,2.85,8.55,4.76l-1.72-4.76,1.72-4.75c-2.18,1.9-5.71,3.7-8.55,4.75Z"/>
+    </g>
+    <text class="cls-3" transform="translate(233.11 552.86)"><tspan x="0" y="0">Maximum</tspan><tspan class="cls-8" x="18.96" y="21.6">V</tspan><tspan x="30.51" y="21.6">alue</tspan></text>
+    <g>
+      <line class="cls-6" x1="384.95" y1="553.12" x2="320.43" y2="553.12"/>
+      <path class="cls-4" d="M390.98,553.12c-2.84-1.05-6.36-2.85-8.55-4.76l1.72,4.76-1.72,4.75c2.18-1.9,5.71-3.7,8.55-4.75Z"/>
+    </g>
+    <text class="cls-3" transform="translate(430.99 154.64)"><tspan x="0" y="0">10 + 9 = 9.5</tspan></text>
+    <line class="cls-6" x1="430.7" y1="158.03" x2="475.7" y2="158.03"/>
+    <text class="cls-3" transform="translate(453.2 174.36)"><tspan x="0" y="0">2</tspan></text>
+    <text class="cls-3" transform="translate(425.35 434.09)"><tspan x="0" y="0">15 + 14 = 14.5</tspan></text>
+    <line class="cls-6" x1="426.45" y1="437.48" x2="479.06" y2="437.48"/>
+    <text class="cls-3" transform="translate(456.56 453.8)"><tspan x="0" y="0">2</tspan></text>
+    <text class="cls-3" transform="translate(104.93 439.8)"><tspan x="0" y="0">19</tspan></text>
+    <text class="cls-3" transform="translate(102 160.88)"><tspan x="0" y="0">14</tspan></text>
+    <circle class="cls-5" cx="143.07" cy="295.02" r="11.25"/>
+    <circle class="cls-5" cx="113.93" cy="433.56" r="11.16"/>
+    <circle class="cls-5" cx="505.19" cy="149.28" r="13.94"/>
+    <circle class="cls-5" cx="408.73" cy="294.74" r="11.25"/>
+    <circle class="cls-5" cx="513.87" cy="428.59" r="18.87"/>
+    <circle class="cls-5" cx="141.75" cy="554.23" r="11.25"/>
+    <circle class="cls-5" cx="409.17" cy="553.68" r="11.25"/>
+    <circle class="cls-5" cx="111" cy="155.64" r="11.16"/>
+    <circle class="cls-5" cx="142.07" cy="36.55" r="11.16"/>
+    <circle class="cls-5" cx="409.73" cy="35.29" r="11.16"/>
+    <g>
+      <line class="cls-6" x1="126.26" y1="568.39" x2="157.48" y2="568.39"/>
+      <line class="cls-6" x1="126.26" y1="570.3" x2="157.48" y2="570.3"/>
+    </g>
+    <g>
+      <line class="cls-6" x1="394.12" y1="567.43" x2="425.34" y2="567.43"/>
+      <line class="cls-6" x1="394.12" y1="569.35" x2="425.34" y2="569.35"/>
+    </g>
+    <text class="cls-3" transform="translate(128.37 593.33)"><tspan x="0" y="0">400</tspan></text>
+    <text class="cls-3" transform="translate(395.67 593.66)"><tspan x="0" y="0">296</tspan></text>
+  </g>
+</svg>

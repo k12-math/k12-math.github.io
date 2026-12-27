@@ -1,0 +1,25 @@
+.md-typeset img { max-width: min(100%, 40rem); height: auto; }
+[data-md-color-scheme="slate"] .md-typeset img { background: #fff; border-radius: .2rem; }
+.md-typeset ol[type="1"] { list-style-type: decimal; }
+.md-typeset ol[type="a"] { list-style-type: lower-alpha; }
+.md-typeset ol[type="i"] { list-style-type: lower-roman; }
+/* tables that have no header row in the source */
+.md-typeset table thead:not(:has(th:not(:empty))) { display: none; }
+.katex-display { overflow-x: auto; overflow-y: hidden; padding: .2rem 0; }
+.lesson-tools { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1rem; }
+.lesson-credit { margin-top: 2rem; font-size: .65rem; color: var(--md-default-fg-color--light); }
+.applet { width: 100%; max-width: 45rem; }
+.applet iframe, div.desmos iframe { width: 100%; height: 100%; border: 1px solid var(--md-default-fg-color--lightest); }
+div.desmos { height: 26rem; max-width: 45rem; }
+
+@media print {
+  .lesson-tools, .applet, .headerlink, .md-top, .md-footer, .md-path { display: none !important; }
+  .md-typeset { font-size: .62rem; }
+  .md-typeset img { max-width: 60%; max-height: 9cm; }
+  .md-typeset img, .md-typeset table, .katex-display { break-inside: avoid; }
+  .md-typeset h2, .md-typeset h3, .md-typeset h4 { break-after: avoid; }
+  .katex-display { overflow: visible; }
+  .md-typeset table:not([class]) { display: table; width: auto; }
+  .md-typeset table:not([class]) :is(td, th) { padding: .3em .8em; }
+  .lesson-credit { break-before: avoid; margin-top: 1rem; }
+}

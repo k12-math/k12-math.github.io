@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="250px" height="250px" viewBox="0 0 250 250" enable-background="new 0 0 250 250" xml:space="preserve">
+<rect x="5" y="5" fill="none" stroke="#000000" stroke-width="3" stroke-miterlimit="10" width="240" height="240"/>
+<circle fill="#EEEEEE" stroke="#231F20" stroke-width="2" stroke-miterlimit="10" cx="125" cy="125" r="120"/>
+<g>
+	
+		<rect x="41.091" y="41.091" transform="matrix(-0.7071 -0.7071 0.7071 -0.7071 125.0002 301.7771)" fill="#FFFFFF" width="167.819" height="167.819"/>
+	<g>
+		<polyline fill="none" stroke="#000000" stroke-width="3" stroke-miterlimit="10" points="123.939,7.395 125,6.334 126.061,7.395 
+					"/>
+		
+			<line fill="none" stroke="#000000" stroke-width="3" stroke-miterlimit="10" stroke-dasharray="2.9967,2.9967" x1="128.18" y1="9.514" x2="241.546" y2="122.88"/>
+		<polyline fill="none" stroke="#000000" stroke-width="3" stroke-miterlimit="10" points="242.605,123.939 243.666,125 
+			242.605,126.061 		"/>
+		
+			<line fill="none" stroke="#000000" stroke-width="3" stroke-miterlimit="10" stroke-dasharray="2.9967,2.9967" x1="240.486" y1="128.18" x2="127.12" y2="241.546"/>
+		<polyline fill="none" stroke="#000000" stroke-width="3" stroke-miterlimit="10" points="126.061,242.605 125,243.666 
+			123.939,242.605 		"/>
+		
+			<line fill="none" stroke="#000000" stroke-width="3" stroke-miterlimit="10" stroke-dasharray="2.9967,2.9967" x1="121.82" y1="240.486" x2="8.455" y2="127.12"/>
+		<polyline fill="none" stroke="#000000" stroke-width="3" stroke-miterlimit="10" points="7.395,126.061 6.334,125 7.395,123.939 
+					"/>
+		
+			<line fill="none" stroke="#000000" stroke-width="3" stroke-miterlimit="10" stroke-dasharray="2.9967,2.9967" x1="9.514" y1="121.82" x2="122.88" y2="8.455"/>
+	</g>
+</g>
+<g>
+</g>
+<g>
+</g>
+<g>
+</g>
+<g>
+</g>
+<g>
+</g>
+<g>
+</g>
+</svg>
